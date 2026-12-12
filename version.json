@@ -1,12 +1,13 @@
 {
-  "latest_version": "1.2.0",
-  "date": "23.11.2026",
+  "latest_version": "1.2.1",
+  "date": "12.12.2026",
   "changelog": [
     "Еще одно глобальное обновление NimiClean v1.2.1",
     "Был переписан дизайн: Новое интро, минимализм и быстродействие с программой",
     "Изменено",
     "Error Bypass: был полностью переписан и обновлен",
+    "Открытие гуи по заданной кнопке",
     "Прочие мелкие изменения"
   ],
-  "download_url": "https://nimiclean.s9idika.workers.dev/nimi/download"
+  "download_url": "https://workupload.com/file/r2QjKHnJFUW"
 }
